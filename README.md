@@ -11,11 +11,19 @@ node build.js            # 生成 dist/（仅正式帖子）
 node server.js           # 本地预览 http://localhost:3000
 ```
 
+本机已配置 pnpm 快捷命令，也可以直接运行：
+
+```bash
+pnpm install
+pnpm run build
+pnpm start
+```
+
 想看示例帖效果（本地专用，不会出现在正式构建里）：
 
 ```bash
-node build.js --examples
-node server.js
+pnpm run build:examples
+pnpm start
 ```
 
 ## 本地上传帖子

@@ -1,7 +1,10 @@
 node_modules/
+.pnpm-store/
 data/
 dist/
 _legacy/
 .DS_Store
 # 本地写作模板：仅用于写文，不提交
 content/posts/模板.md
+# 评论迁移的本机备份、导出数据和含密钥的生成配置
+migration/**/.local/

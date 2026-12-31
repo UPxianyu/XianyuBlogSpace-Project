@@ -1,0 +1,8 @@
+packages:
+  - .
+
+overrides:
+  "@waline/vercel": 1.32.3
+
+allowBuilds:
+  core-js-pure: false

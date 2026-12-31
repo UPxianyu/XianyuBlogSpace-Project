@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.cloudbase.net/cli/cloudbaserc.schema.json",
+  "version": "2.1",
+  "envId": "<新环境ID>",
+  "functionRoot": "migration/waline-cloudbase/fn",
+  "functions": [
+    {
+      "name": "waline",
+      "type": "Event",
+      "runtime": "Nodejs20.19",
+      "handler": "index.main",
+      "timeout": 30,
+      "memorySize": 256,
+      "installDependency": true,
+      "isWaitInstall": true,
+      "dir": "migration/waline-cloudbase/fn/waline",
+      "envVariables": {
+        "TCB_ENV": "<新环境ID>",
+        "SECURE_DOMAINS": "upxianyu.cn,upxianyu.github.io,<新环境ID>.service.tcloudbase.com",
+        "SITE_NAME": "咸鱼的博客",
+        "SITE_URL": "https://upxianyu.cn"
+      }
+    }
+  ]
+}

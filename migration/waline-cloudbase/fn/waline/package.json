@@ -1,0 +1,17 @@
+{
+  "name": "xianyu-waline-cloudbase",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@waline/cloudbase": "1.0.26",
+    "@waline/vercel": "1.32.3",
+    "serverless-http": "2.7.0"
+  },
+  "overrides": {
+    "@waline/vercel": "1.32.3"
+  }
+}

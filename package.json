@@ -4,6 +4,8 @@
   "private": true,
   "description": "个人博客：Markdown 帖子上传、分类、游客评论",
   "scripts": {
+    "build": "node build.js",
+    "build:examples": "node build.js --examples",
     "start": "node server.js"
   },
   "engines": {
